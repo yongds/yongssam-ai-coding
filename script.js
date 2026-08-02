@@ -22,7 +22,7 @@ function setAccordion(open) {
   accordionPanel.hidden = !open;
 }
 
-setAccordion(false);
+setAccordion(true);
 
 if (accordionTrigger) {
   accordionTrigger.addEventListener('click', () => {
