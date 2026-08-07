@@ -648,6 +648,14 @@ ul, ol { list-style: none; }
   opacity: 0.9;
 }
 
+.contact-address {
+  margin-top: 16px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  opacity: 1;
+  line-height: 1.5;
+}
+
 .contact-call {
   display: flex;
   flex-direction: column;
